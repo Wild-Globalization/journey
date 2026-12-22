@@ -13,8 +13,9 @@
     "node": ">=20"
   },
   "dependencies": {
+    "@11ty/eleventy": "4.0.0-alpha.13",
     "@11ty/eleventy-img": "7.0.0",
-    "@awesome.me/buildawesome": "^4.0.0-alpha.10",
+    "@awesome.me/buildawesome": "4.0.0-alpha.13",
     "js-yaml": "4.3.1",
     "markdown-it": "^14.2.0",
     "markdown-it-attrs": "^4.3.1"
